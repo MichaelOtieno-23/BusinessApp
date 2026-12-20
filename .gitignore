@@ -1,0 +1,16 @@
+# Compiled / generated
+*.iml
+.gradle/
+build/
+/captures
+.externalNativeBuild/
+.cxx/
+.artifacts/
+
+# Local config (contains your PC's path)
+local.properties
+/local.properties
+
+# IDE / OS
+.idea/
+.DS_Store

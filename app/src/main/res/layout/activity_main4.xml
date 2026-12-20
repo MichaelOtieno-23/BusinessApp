@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/branchTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NAIROBI (HQ)"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/drinkA"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <CheckBox
+            android:id="@+id/drinkA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Drink A - Ksh 100"
+            android:textSize="16sp"
+            android:layout_marginTop="32dp"
+            app:layout_constraintTop_toBottomOf="@id/branchTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/drinkB" />
+
+        <EditText
+            android:id="@+id/quantityA"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:hint="Qty"
+            android:inputType="number"
+            android:enabled="false"
+            app:layout_constraintBottom_toBottomOf="@id/drinkA"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/drinkA" />
+
+        <CheckBox
+            android:id="@+id/drinkB"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Drink B - Ksh 150"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/drinkA"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/drinkC" />
+
+        <EditText
+            android:id="@+id/quantityB"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:hint="Qty"
+            android:inputType="number"
+            android:enabled="false"
+            app:layout_constraintBottom_toBottomOf="@id/drinkB"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/drinkB" />
+
+        <CheckBox
+            android:id="@+id/drinkC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Drink C - Ksh 200"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@id/drinkB"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/textView" />
+
+        <EditText
+            android:id="@+id/quantityC"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:hint="Qty"
+            android:inputType="number"
+            android:enabled="false"
+            app:layout_constraintBottom_toBottomOf="@id/drinkC"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/drinkC" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Price"
+            app:layout_constraintTop_toBottomOf="@id/drinkC"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/buy"
+            android:layout_marginTop="32dp" />
+
+        <EditText
+            android:id="@+id/totalPrice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:enabled="false"
+            app:layout_constraintBottom_toBottomOf="@id/textView"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/textView"
+            app:layout_constraintTop_toTopOf="@id/textView"
+            android:layout_marginStart="16dp" />
+
+        <Button
+            android:id="@+id/buy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buy"
+            app:layout_constraintTop_toBottomOf="@id/totalPrice"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginTop="32dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
